@@ -6,7 +6,6 @@ import {
   FiTrash2,
   FiStar,
   FiFilter,
-  FiX,
 } from "react-icons/fi";
 import axios from "axios";
 import NoteEditor from "../components/NoteEditor";

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { FiSearch, FiPlus, FiFileText, FiStar, FiClock } from 'react-icons/fi';
 import './Home.css';
@@ -6,7 +6,7 @@ import './Home.css';
 const Home = ({ notes, searchQuery, setSearchQuery }) => {
   const [recentNotes, setRecentNotes] = useState([]);
 
-  React.useEffect(() => {
+  useEffect(() => {
     const sorted = [...notes]
       .sort((a, b) => new Date(b.updatedAt) - new Date(a.updatedAt))
       .slice(0, 6);

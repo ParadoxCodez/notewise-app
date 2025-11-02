@@ -1,0 +1,55 @@
+===========================================
+QUICK COPY-PASTE COMMANDS
+===========================================
+
+STEP 1: GITHUB SETUP
+---------------------
+
+# Navigate to project folder
+cd "C:\Users\PARAM MEHTA\Downloads\NoteWise note taking app (Community)"
+
+# Initialize git
+git init
+
+# Add all files
+git add .
+
+# Commit
+git commit -m "Initial commit - NoteWise app"
+
+# Connect to GitHub (REPLACE YOUR_USERNAME)
+git remote add origin https://github.com/YOUR_USERNAME/notewise-app.git
+
+# Push to GitHub
+git branch -M main
+git push -u origin main
+
+
+STEP 2: VERCEL DEPLOYMENT
+--------------------------
+
+1. Go to vercel.com → Sign up with GitHub
+2. Click "Add New Project"
+3. Select "notewise-app" repository
+4. Click "Import"
+5. IMPORTANT SETTINGS:
+   - Root Directory: client
+   - Framework Preset: Create React App
+   - Output Directory: build
+6. Click "Deploy"
+7. Wait 2-3 minutes
+8. Done! ✅
+
+
+FUTURE UPDATES
+--------------
+
+git add .
+git commit -m "Your changes"
+git push
+
+(Vercel auto-deploys automatically!)
+
+
+===========================================
+

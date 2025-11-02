@@ -19,6 +19,7 @@ const NoteEditor = ({ note, onClose, onSave }) => {
       setCategory(note.category || "General");
     }
     fetchCategories();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [note]);
 
   const fetchCategories = async () => {
